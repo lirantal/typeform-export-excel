@@ -83,7 +83,7 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "lint-staged": "^17.6.0",
-    "markdownlint-cli": "0.49.1",
+    "markdownlint-cli": "0.50.0",
     "opn-cli": "^5.0.0",
     "prettier-standard": "^16.4.1"
   },
